@@ -6,6 +6,7 @@ import { getSettings } from "@/lib/settings";
 import { Logo } from "./Logo";
 
 export async function Footer() {
+  
   const [products, site] = await Promise.all([getProducts(), getSettings()]);
   return (
     <footer className="footer">
