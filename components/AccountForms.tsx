@@ -7,6 +7,7 @@ import { changePassword, resetPassword, saveAccount, signIn, signUp, type Accoun
 
 function Submit({ pending, label, pendingLabel, state }: { pending: boolean; label: string; pendingLabel: string; state: AccountState }) {
   return (
+    
     <div className="full form-actions">
       <button className="btn dark" type="submit" disabled={pending}>{pending ? pendingLabel : label}</button>
       <p className={`form-note${state.ok ? " ok" : ""}`} role="status">{state.error ?? state.ok}</p>
