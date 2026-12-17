@@ -16,7 +16,6 @@ export function Logo({ size = 56, full = false, tone = "dark", className }: { si
       <text x="60" y={full ? 68 : 74} textAnchor="middle" style={{ fontFamily: "var(--font-serif), Georgia, serif" }} fontSize={full ? 25 : 29} letterSpacing="1.5" fill={word}>AXON</text>
       {full && (
         <>
-
           <text x="60" y="80" textAnchor="middle" style={{ fontFamily: "var(--font-sans), system-ui, sans-serif" }} fontSize="5.2" letterSpacing="1.6" fill={sub}>SUPLEMENTOS NATURAIS</text>
           <line x1="46" x2="74" y1="87" y2="87" stroke="#D6AE65" strokeWidth=".6" />
           <text x="60" y="95" textAnchor="middle" style={{ fontFamily: "var(--font-sans), system-ui, sans-serif" }} fontSize="4.2" letterSpacing="1.3" fill={sub}>UMA VIDA EXTRAORDINÁRIA</text>
