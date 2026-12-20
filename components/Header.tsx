@@ -12,6 +12,7 @@ const links = [
   { href: "/contato", label: "Contato" },
 ];
 
+
 export function Header({ signedIn }: { signedIn: boolean }) {
   const pathname = usePathname();
   const items = [...links, signedIn ? { href: "/conta", label: "Minha conta" } : { href: "/entrar", label: "Entrar" }];
