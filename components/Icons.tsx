@@ -4,6 +4,7 @@ import type { Benefit } from "@/lib/products";
 const benefitPaths: Record<Benefit, React.ReactNode> = {
   
   energia: <path d="M13 3 5 14h6l-1 7 8-11h-6z" />,
+  
   equilibrio: <><path d="M12 4v16M6 20h12M4 9h16" /><path d="M4 9l-2 5a3 3 0 0 0 4 0zM20 9l-2 5a3 3 0 0 0 4 0z" /></>,
   foco: <><circle cx="12" cy="12" r="8" /><circle cx="12" cy="12" r="4" /><circle cx="12" cy="12" r=".8" /></>,
   imunidade: <><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z" /><path d="M12 8v8M8 12h8" /></>,
