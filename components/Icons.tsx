@@ -2,6 +2,7 @@ import type { Benefit } from "@/lib/products";
 
 // Ícones lineares de benefícios (24×24, traço fino), um único estilo para todo o site.
 const benefitPaths: Record<Benefit, React.ReactNode> = {
+  
   energia: <path d="M13 3 5 14h6l-1 7 8-11h-6z" />,
   equilibrio: <><path d="M12 4v16M6 20h12M4 9h16" /><path d="M4 9l-2 5a3 3 0 0 0 4 0zM20 9l-2 5a3 3 0 0 0 4 0z" /></>,
   foco: <><circle cx="12" cy="12" r="8" /><circle cx="12" cy="12" r="4" /><circle cx="12" cy="12" r=".8" /></>,
