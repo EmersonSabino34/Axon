@@ -1,6 +1,7 @@
 /* AXON: bandas alternadas verde profundo / creme, coluna de 1180px, filetes dourados separam áreas (manual §05).
    Proporção do manual: 60% verde, 25% creme/bege, 10% dourado, 5% cinza. */
 :root {
+   
   --verde: #10291F;
   --verde-2: #173A2C;
   --verde-3: #0B1E16;
