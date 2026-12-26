@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+
 import { Montserrat, Playfair_Display } from "next/font/google";
 import { site } from "@/lib/site";
 import "./globals.css";
